@@ -19,4 +19,4 @@
     * Up arrow
 * **Canceling/stopping a command**:
     * Control + C
-
+* More keyboard shortcuts: http://teohm.com/blog/shortcuts-to-move-faster-in-bash-command-line/
