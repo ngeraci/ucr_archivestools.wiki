@@ -5,6 +5,8 @@
     * **Shift + right-click** on the file and choose "Copy as path" from the menu.
 
 ## Git Bash tips
+These are a few helpful For lots more information and context about working in the Bash environment, see [Library Carpentry: The Shell Lesson](https://librarycarpentry.github.io/lc-shell/).
+
 * **Paste**:
    * Right-click and choose "Paste" from the menu OR
    * Use the shortcut **Shift + Insert**
@@ -17,8 +19,4 @@
     * Up arrow
 * **Canceling/stopping a command**:
     * Control + C
-
-For lots more information and context about working in the Bash environment, see [Library Carpentry: The Shell Lesson](https://librarycarpentry.github.io/lc-shell/)
-
- 
 
